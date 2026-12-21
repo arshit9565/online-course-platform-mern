@@ -179,6 +179,6 @@ docker compose down
 ## Documentation & Submission Artifacts
 
 - **System Architecture Diagram:** [`docs/architecture.png`](docs/architecture.png) / [`docs/architecture.svg`](docs/architecture.svg)
-- **Demo Video Script (2–3 min):** [`docs/demo-script.md`](docs/demo-script.md)
+- **Demo Video Script (2–3 min):** 
 - **Full Assignment Report (Markdown):** [`docs/FullStack_Assignment_ArshitVerma_2501940034.md`](docs/FullStack_Assignment_ArshitVerma_2501940034.md)
 - **Full Assignment Report (Word `.docx`):** [`docs/FullStack_Assignment_ArshitVerma_2501940034.docx`](docs/FullStack_Assignment_ArshitVerma_2501940034.docx)
