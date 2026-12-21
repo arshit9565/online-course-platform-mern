@@ -1,0 +1,202 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="Segoe UI, Arial, Helvetica, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#eef2ff"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="clientGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="apiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ecfeff"/>
+      <stop offset="100%" stop-color="#cffafe"/>
+    </linearGradient>
+    <linearGradient id="authGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fefce8"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    <linearGradient id="dbGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+    <linearGradient id="storeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1d4ed8"/>
+    </marker>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#047857"/>
+    </marker>
+    <marker id="arrowPurple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6d28d9"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b45309"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="86" fill="url(#headerGrad)"/>
+  <text x="40" y="40" fill="#ffffff" font-size="26" font-weight="700">CourseMaster — MERN Online Course Platform Architecture</text>
+  <text x="40" y="66" fill="#cbd5e1" font-size="14">Arshit Verma (2501940034)  •  MCA (AI/ML)  •  K.R. Mangalam University, Gurugram</text>
+
+  <!-- Layer 1: Client (React + Vite) -->
+  <g filter="url(#shadow)">
+    <rect x="40" y="160" width="250" height="330" rx="14" fill="url(#clientGrad)" stroke="#2563eb" stroke-width="2"/>
+    <rect x="40" y="160" width="250" height="44" rx="12" fill="#2563eb"/>
+    <rect x="40" y="186" width="250" height="18" fill="#2563eb"/>
+    <text x="165" y="188" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">1. CLIENT LAYER</text>
+
+    <text x="165" y="232" text-anchor="middle" fill="#1e3a8a" font-size="16" font-weight="700">React 18 + Vite SPA</text>
+    <text x="165" y="252" text-anchor="middle" fill="#334155" font-size="12">(Deployed on Vercel / Nginx)</text>
+
+    <rect x="60" y="272" width="210" height="36" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="165" y="295" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Sign Up / Login (JWT Storage)</text>
+
+    <rect x="60" y="318" width="210" height="36" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="165" y="341" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Catalog Search &amp; Pagination</text>
+
+    <rect x="60" y="364" width="210" height="36" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="165" y="387" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Course Player &amp; Progress UI</text>
+
+    <rect x="60" y="410" width="210" height="36" rx="8" fill="#ffffff" stroke="#93c5fd"/>
+    <text x="165" y="433" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Instructor Dashboard CRUD</text>
+
+    <text x="165" y="472" text-anchor="middle" fill="#475569" font-size="11">Browser / Mobile Web Client</text>
+  </g>
+
+  <!-- Layer 2: API Layer (Node + Express) -->
+  <g filter="url(#shadow)">
+    <rect x="370" y="130" width="320" height="390" rx="14" fill="url(#apiGrad)" stroke="#0891b2" stroke-width="2"/>
+    <rect x="370" y="130" width="320" height="44" rx="12" fill="#0891b2"/>
+    <rect x="370" y="156" width="320" height="18" fill="#0891b2"/>
+    <text x="530" y="158" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">2. API LAYER (EXPRESS REST)</text>
+
+    <text x="530" y="200" text-anchor="middle" fill="#155e75" font-size="16" font-weight="700">Node.js 20 + Express 4</text>
+    <text x="530" y="219" text-anchor="middle" fill="#334155" font-size="12">Helmet • CORS • Morgan • Rate Limit</text>
+
+    <rect x="392" y="238" width="276" height="42" rx="8" fill="#ffffff" stroke="#67e8f9"/>
+    <text x="530" y="256" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">/api/auth</text>
+    <text x="530" y="272" text-anchor="middle" fill="#475569" font-size="11">register • login • me</text>
+
+    <rect x="392" y="290" width="276" height="42" rx="8" fill="#ffffff" stroke="#67e8f9"/>
+    <text x="530" y="308" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">/api/courses</text>
+    <text x="530" y="324" text-anchor="middle" fill="#475569" font-size="11">search • category filter • pagination • detail</text>
+
+    <rect x="392" y="342" width="276" height="42" rx="8" fill="#ffffff" stroke="#67e8f9"/>
+    <text x="530" y="360" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">/api/enrollments</text>
+    <text x="530" y="376" text-anchor="middle" fill="#475569" font-size="11">enroll • duplicate guard • progress %</text>
+
+    <rect x="392" y="394" width="276" height="42" rx="8" fill="#ffffff" stroke="#67e8f9"/>
+    <text x="530" y="412" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">/api/instructor</text>
+    <text x="530" y="428" text-anchor="middle" fill="#475569" font-size="11">course/lesson CRUD • counts • presign URL</text>
+
+    <rect x="392" y="446" width="276" height="42" rx="8" fill="#ffffff" stroke="#67e8f9"/>
+    <text x="530" y="464" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">/api/health &amp; Error Middleware</text>
+    <text x="530" y="480" text-anchor="middle" fill="#475569" font-size="11">Docker healthcheck • JSON error envelope</text>
+
+    <text x="530" y="508" text-anchor="middle" fill="#475569" font-size="11">(Render Web Service / Docker Container :5000)</text>
+  </g>
+
+  <!-- Layer 4: Authentication Middleware Box (Bottom Center-Left) -->
+  <g filter="url(#shadow)">
+    <rect x="370" y="558" width="320" height="122" rx="14" fill="url(#authGrad)" stroke="#d97706" stroke-width="2"/>
+    <text x="530" y="586" text-anchor="middle" fill="#92400e" font-size="14" font-weight="700">4. AUTHENTICATION &amp; RBAC LAYER</text>
+    <text x="530" y="610" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">bcrypt Password Hashing (salted)</text>
+    <text x="530" y="630" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="600">Stateless JWT Access Tokens (Bearer)</text>
+    <text x="530" y="650" text-anchor="middle" fill="#475569" font-size="11">authenticate() &amp; authorizeRoles('instructor')</text>
+    <text x="530" y="668" text-anchor="middle" fill="#78350f" font-size="11">Protects enrollment &amp; instructor routes</text>
+  </g>
+
+  <!-- Layer 3: MongoDB Database -->
+  <g filter="url(#shadow)">
+    <rect x="780" y="130" width="460" height="250" rx="14" fill="url(#dbGrad)" stroke="#059669" stroke-width="2"/>
+    <rect x="780" y="130" width="460" height="44" rx="12" fill="#059669"/>
+    <rect x="780" y="156" width="460" height="18" fill="#059669"/>
+    <text x="1010" y="158" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">3. DATABASE LAYER — MONGODB / MONGOOSE</text>
+
+    <rect x="802" y="196" width="198" height="72" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+    <text x="901" y="218" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Users Collection</text>
+    <text x="901" y="236" text-anchor="middle" fill="#475569" font-size="11">name, email (unique),</text>
+    <text x="901" y="252" text-anchor="middle" fill="#475569" font-size="11">passwordHash, role</text>
+
+    <rect x="1020" y="196" width="198" height="72" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+    <text x="1119" y="218" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Courses Collection</text>
+    <text x="1119" y="236" text-anchor="middle" fill="#475569" font-size="11">title, category, price,</text>
+    <text x="1119" y="252" text-anchor="middle" fill="#475569" font-size="11">instructorId, tags[], text index</text>
+
+    <rect x="802" y="284" width="198" height="72" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+    <text x="901" y="306" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Lessons Collection</text>
+    <text x="901" y="324" text-anchor="middle" fill="#475569" font-size="11">courseId, contentType,</text>
+    <text x="901" y="340" text-anchor="middle" fill="#475569" font-size="11">mediaUrl, quizOptions[]</text>
+
+    <rect x="1020" y="284" width="198" height="72" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+    <text x="1119" y="306" text-anchor="middle" fill="#065f46" font-size="13" font-weight="700">Enrollments Collection</text>
+    <text x="1119" y="324" text-anchor="middle" fill="#475569" font-size="11">unique(studentId, courseId),</text>
+    <text x="1119" y="340" text-anchor="middle" fill="#475569" font-size="11">completedLessonIds, %</text>
+  </g>
+
+  <!-- Layer 5: Object Storage / CDN -->
+  <g filter="url(#shadow)">
+    <rect x="780" y="425" width="460" height="205" rx="14" fill="url(#storeGrad)" stroke="#7c3aed" stroke-width="2"/>
+    <rect x="780" y="425" width="460" height="44" rx="12" fill="#7c3aed"/>
+    <rect x="780" y="451" width="460" height="18" fill="#7c3aed"/>
+    <text x="1010" y="453" text-anchor="middle" fill="#ffffff" font-size="15" font-weight="700">5. FILE / OBJECT STORAGE &amp; CDN</text>
+
+    <text x="1010" y="498" text-anchor="middle" fill="#5b21b6" font-size="15" font-weight="700">S3 / Cloudinary Abstraction</text>
+    <text x="1010" y="520" text-anchor="middle" fill="#334155" font-size="12">config/storage.js generates pre-signed PUT URLs</text>
+
+    <rect x="810" y="538" width="190" height="68" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+    <text x="905" y="564" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">Video &amp; Thumbnail Assets</text>
+    <text x="905" y="584" text-anchor="middle" fill="#475569" font-size="11">Direct upload via signed URL</text>
+    <text x="905" y="598" text-anchor="middle" fill="#475569" font-size="11">(Offloaded from Node API)</text>
+
+    <rect x="1020" y="538" width="190" height="68" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+    <text x="1115" y="564" text-anchor="middle" fill="#0f172a" font-size="12" font-weight="700">External URL Refs in DB</text>
+    <text x="1115" y="584" text-anchor="middle" fill="#475569" font-size="11">thumbnailUrl &amp; mediaUrl</text>
+    <text x="1115" y="598" text-anchor="middle" fill="#475569" font-size="11">served over CDN edge</text>
+  </g>
+
+  <!-- Connecting Arrows -->
+  <!-- Client <-> API -->
+  <line x1="292" y1="305" x2="365" y2="305" stroke="#1d4ed8" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+  <line x1="368" y1="335" x2="295" y2="335" stroke="#475569" stroke-width="2" stroke-dasharray="5,4" marker-end="url(#arrowSlate)"/>
+  <text x="330" y="294" text-anchor="middle" fill="#1d4ed8" font-size="10.5" font-weight="700">HTTPS JSON</text>
+  <text x="330" y="352" text-anchor="middle" fill="#475569" font-size="10">Bearer JWT</text>
+
+  <!-- API <-> Auth Middleware (two crisp vertical arrows) -->
+  <line x1="516" y1="521" x2="516" y2="553" stroke="#b45309" stroke-width="2.4" marker-end="url(#arrowAmber)"/>
+  <line x1="544" y1="556" x2="544" y2="524" stroke="#b45309" stroke-width="2.4" marker-end="url(#arrowAmber)"/>
+
+  <!-- API <-> MongoDB (two crisp horizontal arrows) -->
+  <line x1="692" y1="248" x2="775" y2="248" stroke="#047857" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+  <line x1="778" y1="264" x2="695" y2="264" stroke="#047857" stroke-width="2.4" marker-end="url(#arrowGreen)"/>
+  <text x="735" y="236" text-anchor="middle" fill="#047857" font-size="10.5" font-weight="700">Mongoose</text>
+  <text x="735" y="281" text-anchor="middle" fill="#047857" font-size="10">ODM / TCP</text>
+
+  <!-- API -> Storage (Pre-sign URL) -->
+  <line x1="692" y1="450" x2="775" y2="486" stroke="#6d28d9" stroke-width="2.5" marker-end="url(#arrowPurple)"/>
+  <text x="734" y="446" text-anchor="middle" fill="#6d28d9" font-size="10" font-weight="700">Pre-signed</text>
+  <text x="731" y="497" text-anchor="middle" fill="#6d28d9" font-size="10">PUT URL</text>
+
+  <!-- Client direct stream from Storage/CDN -->
+  <path d="M 165 492 L 165 696 L 1010 696 L 1010 634" fill="none" stroke="#7c3aed" stroke-width="2.2" stroke-dasharray="7,5" marker-end="url(#arrowPurple)"/>
+  <rect x="415" y="683" width="380" height="25" rx="6" fill="#f5f3ff" stroke="#a78bfa" stroke-width="1.2"/>
+  <text x="605" y="700" text-anchor="middle" fill="#5b21b6" font-size="11" font-weight="700">Direct Media Upload / CDN Video Streaming (No Node Bottleneck)</text>
+</svg>
